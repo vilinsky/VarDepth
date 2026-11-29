@@ -1,0 +1,32 @@
+{
+  "lowpass": {
+    "source": "v47",
+    "indel": "off",
+    "snp": "sensitive"
+  },
+  "wgs2": {
+    "source": "v47",
+    "indel": "repeat",
+    "snp": "off"
+  },
+  "wgs8": {
+    "source": "v47",
+    "indel": "off",
+    "snp": "off"
+  },
+  "wgs": {
+    "source": "v47",
+    "indel": "off",
+    "snp": "off"
+  },
+  "wes": {
+    "source": "v47",
+    "indel": "off",
+    "snp": "off"
+  },
+  "hybrid": {
+    "source": "v47",
+    "indel": "off",
+    "snp": "off"
+  }
+}

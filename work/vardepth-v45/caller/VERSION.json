@@ -1,0 +1,8 @@
+{
+  "version": "0.45.0-dev1",
+  "status": "development caller",
+  "parent_version": "0.41.0-rc1",
+  "parent_lock_sha256": "e12aadf6691d30d6b913026c93a9ee3f06bc2ce3f465e4664e5269409d982f63",
+  "caller_model_weights_changed": false,
+  "caller_scientific_parameters_changed": false
+}

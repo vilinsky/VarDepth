@@ -1,0 +1,1 @@
+The QUILT2 comparison uses the upstream command-line scripts from QUILT 2.0.4 by Robert W. Davies, Zilong Li and contributors. The two scripts in `work/vardepth-v45/benchmark/pilot47/` retain the upstream GNU General Public License, version 3. [Upstream source](https://github.com/rwdavies/QUILT/tree/05056767c64d1f1405c7cbccd4eaec41a45bc9cb) · [Licence text](QUILT-COPYING.txt)

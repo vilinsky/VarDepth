@@ -1,0 +1,11 @@
+{
+  "schema": "vardepth-indel-swaps-v1",
+  "block_bp": 1000000,
+  "model46_sha256": "21075e5b01f2b1d6bec3e2962ecf7a50dcd76eb7b19cd34d4ada40c5c267f2fc",
+  "budget_basis_points": {
+    "lowpass": 0,
+    "wes": 50,
+    "hybrid": 50
+  },
+  "training_capture_sha256": "1291c5b12c452a2e14d8380c8ad7a62ee6e0674c56b24f427e377ab87eb7cd93"
+}

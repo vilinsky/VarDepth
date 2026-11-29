@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite VarDepth v51 and report the version and model checksums used."
+title: "VarDepth v51"
+type: software
+authors:
+  - family-names: Ilinsky
+    given-names: Valery
+    affiliation: Eligens SIA
+version: "v51"
+date-released: "2026-11-29"
+repository-code: "https://github.com/vilinsky/VarDepth"
+url: "https://github.com/vilinsky/VarDepth/releases/tag/v51"

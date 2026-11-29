@@ -1,0 +1,62 @@
+{
+  "version": "0.45.0-dev1",
+  "assembly": {
+    "randomized_differential_cases": 220,
+    "overlapping_molecule_differential_case": true,
+    "shipped_assembly_unit_tests": 3,
+    "public_sample": "HG002",
+    "reference": "GRCh38",
+    "interval_bed0": [
+      "chr22",
+      20000000,
+      21000000
+    ],
+    "seed_contexts": 46,
+    "assays": [
+      "WGS",
+      "WES",
+      "low-cov WGS",
+      "low-cov WGS + WES"
+    ],
+    "agreement": "Identical ordered alleles and all proposal statistics for all 46 contexts in each assay."
+  },
+  "relocated_cram": {
+    "matched_bam": true,
+    "known_rows": 1,
+    "features": 40,
+    "site_molecules": 100,
+    "alternate_fraction": 0.5,
+    "regression": "tests/test_relocated_cram.py"
+  },
+  "candidate_full_bam_to_phased_vcf_run": false,
+  "parent_version": "0.41.0-rc1",
+  "parent_validation": {
+    "portability_regression": {
+      "success": true,
+      "records_compared": 1243162,
+      "differences": [],
+      "expected": "/mnt/vdpub14-analysis01/v35-coverage-regression/d30/calibrated-v2/frozen/HG003/calls.vcf.gz",
+      "actual": "/mnt/vdpub14-analysis01/v41-release-benchmark/parity02/post/calibrated-v2/frozen/HG003/calls.vcf.gz",
+      "criterion": "identical full VCF data records; headers may contain new paths"
+    },
+    "smoke": {
+      "success": true,
+      "packaging_regression_records": 1243162,
+      "smoke_interval": "chr20:10000001-10100000",
+      "quality_labels_used": false,
+      "genotype_phase_invariance": true
+    },
+    "truth_labels_used_for_this_release_selection": false
+  },
+  "run_local_kernel_cache": {
+    "covered": [
+      "overlapping isolated runtime directories",
+      "changed build fingerprint recompiles only the private kernel",
+      "repeated run starts from packaged marker",
+      "source corruption aborts completion and a later run",
+      "complete source and manifest verified before and after launch"
+    ],
+    "tests": "tests/test_private_runtime.py",
+    "timing": "launcher copy, cleanup and verification costs were not included in assembly or filter timings"
+  }
+}
