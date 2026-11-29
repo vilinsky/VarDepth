@@ -1,5 +1,9 @@
 # VarDepth
 
+**Current software release.** Download the evaluated v51 caller and trained models, or clone the `v51` tag. [VarDepth v51 release](https://github.com/vilinsky/VarDepth/releases/tag/v51) · [Browse the v51 source](https://github.com/vilinsky/VarDepth/tree/v51)
+
+## September 2026 research snapshot
+
 VarDepth combines read likelihoods and reference-panel haplotype context for autosomal diploid SNV and short-indel inference. This research snapshot contains the frozen **0.41.0-rc1 caller**, the **0.44.0-dev1 coverage-adaptive filter**, model weights, and a reproducible aggregate benchmark of public HG005 data.
 
 The reference context is probabilistic. The implementation does not replace the FASTA with an imputed genome or remap all reads to a personalised reference.
